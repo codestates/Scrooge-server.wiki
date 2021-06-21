@@ -2,7 +2,7 @@
   - [Home]()
 - 팀
   - [Work Log]()
-  - [Team Rules](https://github.com/codestates/BBira-server/wiki/Team-Rules)
+  - [Team Rules]()
 - 기획
   - [Requirements]()
   - [Wireframe]()
