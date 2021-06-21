@@ -2,7 +2,7 @@
 
 ### 협업 시간
 
-10:00am ~ 22:00pm ( zoom : Online, no cam, no mike)
+10:00am ~ 22:00pm ( Discord : Online, no cam)
 
 14:00pm ~ 14:30pm (중간 상황 점검)
 
