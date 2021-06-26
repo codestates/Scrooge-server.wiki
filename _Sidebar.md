@@ -1,5 +1,5 @@
 - 홈
-  - [Home]()
+  - [Home](https://github.com/codestates/Scrooge-server/wiki)
 - 팀
   - [Work Log]()
   - [Team Rules](https://github.com/codestates/Scrooge-server/wiki/Team-Rules)
