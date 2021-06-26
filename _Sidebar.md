@@ -1,7 +1,7 @@
 - 홈
   - [Home](https://github.com/codestates/Scrooge-server/wiki)
 - 팀
-  - [Work Log]()
+  - [Work Log](https://github.com/codestates/Scrooge-server/wiki/Work-Log)
   - [Team Rules](https://github.com/codestates/Scrooge-server/wiki/Team-Rules)
 - 기획
   - [Requirements](https://github.com/codestates/Scrooge-server/wiki/Requirements)
