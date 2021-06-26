@@ -4,7 +4,7 @@
   - [Work Log]()
   - [Team Rules](https://github.com/codestates/Scrooge-server/wiki/Team-Rules)
 - 기획
-  - [Requirements]()
+  - [Requirements](https://github.com/codestates/Scrooge-server/wiki/Requirements)
   - [Wireframe]()
   - [DB Schema]()
   - [System Architecture]()
