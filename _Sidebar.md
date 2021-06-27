@@ -8,6 +8,6 @@
   - [Wireframe](https://github.com/codestates/Scrooge-server/wiki/Wireframe)
   - [DB Schema](https://github.com/codestates/Scrooge-server/wiki/DB-Schema)
   - [System Architecture](https://github.com/codestates/Scrooge-server/wiki/System-Architecture)
-  - [UI Design]()
+  - [UI Design](https://github.com/codestates/Scrooge-server/wiki/UI-Design)
   - [API Document](https://github.com/codestates/Scrooge-server/wiki/System-Architecture)
-  - [Tech Stack]()
+  - [Tech Stack](https://github.com/codestates/Scrooge-server/wiki/Tech-Stack)
