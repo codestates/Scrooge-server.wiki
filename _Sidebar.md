@@ -5,9 +5,9 @@
   - [Team Rules](https://github.com/codestates/Scrooge-server/wiki/Team-Rules)
 - 기획
   - [Requirements](https://github.com/codestates/Scrooge-server/wiki/Requirements)
-  - [Wireframe]()
-  - [DB Schema]()
-  - [System Architecture]()
+  - [Wireframe](https://github.com/codestates/Scrooge-server/wiki/Wireframe)
+  - [DB Schema](https://github.com/codestates/Scrooge-server/wiki/DB-Schema)
+  - [System Architecture](https://github.com/codestates/Scrooge-server/wiki/System-Architecture)
   - [UI Design]()
-  - [API Document]()
+  - [API Document](https://github.com/codestates/Scrooge-server/wiki/System-Architecture)
   - [Tech Stack]()
