@@ -9,5 +9,5 @@
   - [DB Schema](https://github.com/codestates/Scrooge-server/wiki/DB-Schema)
   - [System Architecture](https://github.com/codestates/Scrooge-server/wiki/System-Architecture)
   - [UI Design](https://github.com/codestates/Scrooge-server/wiki/UI-Design)
-  - [API Document](https://github.com/codestates/Scrooge-server/wiki/System-Architecture)
+  - [API Document](https://github.com/codestates/Scrooge-server/wiki/API-Document)
   - [Tech Stack](https://github.com/codestates/Scrooge-server/wiki/Tech-Stack)
