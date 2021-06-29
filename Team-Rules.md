@@ -26,7 +26,7 @@
 
 제목만 간략히, 첫 글자는 **대문자**!
 
-[type 종류](https://hyeran-story.tistory.com/99) 간략한 제목 `ex) Fix app.js`
+type 종류 + 간략한 제목 `ex) Fix app.js`
 <details>
   <summary>Type 종류</summary>
 <ul>
