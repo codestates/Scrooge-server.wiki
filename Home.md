@@ -3,7 +3,10 @@ Welcome to the Scrooge wiki!
 # 프로젝트 Scrooge
 
 ## Logo
+<img src="https://github.com/codestates/Scrooge-server/blob/master/Wiki_image/logo.png?raw=true" width="30%">
 
+## Mascot
+<img src="https://github.com/codestates/Scrooge-server/blob/master/Wiki_image/%EB%A7%88%EC%8A%A4%EC%BD%94%EB%93%9C.png?raw=true" width="30%">
 
 # About Project
 Scrooge는 단순히 수입과 지출이 완벽하게 똑같아야 차액이 생기지 않는 가계부가 아닙니다. <br>
