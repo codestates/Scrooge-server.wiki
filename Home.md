@@ -1,4 +1,4 @@
-## 돈 버는 가계부 Scrooge
+## Scrooge
 <img src="https://github.com/codestates/Scrooge-server/blob/master/Wiki_image/logo.png?raw=true" width="60%">
 
 ## About
