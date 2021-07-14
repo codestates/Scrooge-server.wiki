@@ -1,9 +1,9 @@
-- 홈
+- Home
   - [Home](https://github.com/codestates/Scrooge-server/wiki)
-- 팀
+- Team A.T.M
   - [Work Log](https://github.com/codestates/Scrooge-server/wiki/Work-Log)
   - [A.T.M Rules](https://github.com/codestates/Scrooge-server/wiki/Team-Rules)
-- 기획
+- Plan & Work
   - [Requirements](https://github.com/codestates/Scrooge-server/wiki/Requirements)
   - [Wireframe](https://github.com/codestates/Scrooge-server/wiki/Wireframe)
   - [DB Schema](https://github.com/codestates/Scrooge-server/wiki/DB-Schema)
