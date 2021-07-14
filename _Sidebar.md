@@ -1,6 +1,5 @@
-- Home
-  - [Home](https://github.com/codestates/Scrooge-server/wiki)
-- Team A.T.M
+- [Home](https://github.com/codestates/Scrooge-server/wiki)
+- [Team A.T.M]()
   - [Work Log](https://github.com/codestates/Scrooge-server/wiki/Work-Log)
   - [A.T.M Rules](https://github.com/codestates/Scrooge-server/wiki/Team-Rules)
 - Plan & Work
