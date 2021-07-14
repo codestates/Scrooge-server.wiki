@@ -62,7 +62,7 @@
   <summary>이찬양</summary>
     <ul>
       <li>Position : Back_end</li>
-      <li>Stack : node.js, express, sequelize, mysql, AWS, axios</li>
+      <li>Stack : `node.js`, `express`, `sequelize`, `mysql`, `AWS`, `axios`</li>
       <li>
         <span>Contributions</span>
         <ul>
