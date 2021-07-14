@@ -1,6 +1,6 @@
 Welcome to the Scrooge wiki!
 
-# 프로젝트 Scrooge
+# Scrooge
 
 ## Logo
 <img src="https://github.com/codestates/Scrooge-server/blob/master/Wiki_image/logo.png?raw=true" width="30%">
