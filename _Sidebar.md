@@ -1,7 +1,7 @@
 - [Home](https://github.com/codestates/Scrooge-server/wiki)
 - [Team A.T.M](https://github.com/codestates/Scrooge-server/wiki/A.T.M-Member)
   - [Work Log](https://github.com/codestates/Scrooge-server/wiki/Work-Log)
-  - [A.T.M Rules](https://github.com/codestates/Scrooge-server/wiki/Team-Rules)
+  - [A.T.M Rules](https://github.com/codestates/Scrooge-server/wiki/A.T.M-Rules)
 - Plan & Work
   - [Requirements](https://github.com/codestates/Scrooge-server/wiki/Requirements)
   - [Wireframe](https://github.com/codestates/Scrooge-server/wiki/Wireframe)
