@@ -1,16 +1,34 @@
-## 돈 버는 가계부 Scrooge
-<img src="https://github.com/codestates/Scrooge-server/blob/master/Wiki_image/logo.png?raw=true" width="60%">
+<p align="center">
+<img src="https://github.com/codestates/Scrooge-server/blob/master/Wiki_image/%E1%84%92%E1%85%B4%E1%86%AB%E1%84%85%E1%85%A9%E1%84%80%E1%85%A9.png?raw=true" width="50%"><br>
+<img src="https://github.com/codestates/Scrooge-server/blob/master/Wiki_image/%E1%84%83%E1%85%B5%E1%84%91%E1%85%A9%E1%86%AF%E1%84%90%E1%85%B3%20%E1%84%86%E1%85%A1%E1%84%89%E1%85%B3%E1%84%8F%E1%85%A9%E1%84%90%E1%85%B3%20%E1%84%8B%E1%85%B5%E1%84%86%E1%85%B5%E1%84%8C%E1%85%B5.png?raw=true" width="2%"> <strong>Scrooge는 자신만의 예산을 설정하여 계획적인 지출 습관을 만들도록 유도합니다</strong>
+</p>
 
-## About
-다년간의 사용 경험으로부터 만들어낸 가장 완벽한 가계부, Scrooge<br>
+<br>
 
-Scrooge는 단순히 수입과 지출이 완벽하게 똑같아야 차액이 생기지 않는 가계부가 아닙니다.<br>
+---
+
+<br>
+
+## About Scrooge
+![](https://img.shields.io/badge/Project-Scrooge-blueviolet?style=for-the-badge)
+![](https://img.shields.io/badge/Scrooge-Web-black?style=for-the-badge)
+![](https://img.shields.io/badge/Scrooge-tablet-purple?style=for-the-badge)
+![](https://img.shields.io/badge/Scrooge-mobile-%23D13212?style=for-the-badge)<br><br>
+다년간의 사용 경험으로부터 만들어낸 가장 완벽한 가계부, Scrooge <br>
+
+Scrooge는 단순히 수입과 지출이 완벽하게 똑같아야 차액이 생기지 않는 가계부가 아닙니다. <br>
+
 스스로 예산을 정해 계획적인 지출을 할 수 있도록 도와주는 웹 앱입니다.<br>
 
+<img src="https://github.com/codestates/Scrooge-server/blob/master/Wiki_image/%E1%84%83%E1%85%B5%E1%84%91%E1%85%A9%E1%86%AF%E1%84%90%E1%85%B3%20%E1%84%86%E1%85%A1%E1%84%89%E1%85%B3%E1%84%8F%E1%85%A9%E1%84%90%E1%85%B3%20%E1%84%8B%E1%85%B5%E1%84%86%E1%85%B5%E1%84%8C%E1%85%B5.png?raw=true" width="2%"> **[Scrooge 구경가기](https://scrooge.today)**<br>
+<img src="https://github.com/codestates/Scrooge-server/blob/master/Wiki_image/%E1%84%83%E1%85%B5%E1%84%91%E1%85%A9%E1%86%AF%E1%84%90%E1%85%B3%20%E1%84%86%E1%85%A1%E1%84%89%E1%85%B3%E1%84%8F%E1%85%A9%E1%84%90%E1%85%B3%20%E1%84%8B%E1%85%B5%E1%84%86%E1%85%B5%E1%84%8C%E1%85%B5.png?raw=true" width="2%"> **[Notion 구경가기]()**
+
 ## Landing page
+<img src="https://github.com/codestates/Scrooge-server/blob/master/Wiki_image/%E1%84%82%E1%85%A9%E1%84%89%E1%85%A7%E1%86%AB%E1%84%86%E1%85%AE%E1%86%AB%E1%84%89%E1%85%A5%20gif/Landing%20page/%E1%84%85%E1%85%A2%E1%86%AB%E1%84%83%E1%85%B5%E1%86%BC.gif?raw=true" width="80%" height="80%">
+
 
 ## Tech Stack<br>
-<img src="https://github.com/codestates/Scrooge-server/blob/master/Wiki_image/3D%E1%84%8B%E1%85%A1%E1%84%8F%E1%85%B5%E1%84%90%E1%85%A6%E1%86%A8%E1%84%8E%E1%85%A7.png?raw=true" width="60%" height="80%">
+<img src="https://github.com/codestates/Scrooge-server/blob/master/Wiki_image/3D%E1%84%8B%E1%85%A1%E1%84%8F%E1%85%B5%E1%84%90%E1%85%A6%E1%86%A8%E1%84%8E%E1%85%A7.png?raw=true" width="80%" height="60%">
 
 **COMMON**<br>
 ![](https://img.shields.io/badge/Common-Node-blue?style=for-the-badge&logoColor=white%22)
