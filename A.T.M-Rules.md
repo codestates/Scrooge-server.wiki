@@ -1,4 +1,4 @@
-## Team Rules
+## A.T.M Rules
 
 ### 협업 시간
 
