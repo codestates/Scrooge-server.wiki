@@ -10,6 +10,7 @@
 <br>
 
 ## About Scrooge
+<img src="https://github.com/codestates/Scrooge-server/blob/master/Wiki_image/%E1%84%92%E1%85%B4%E1%86%AB%E1%84%85%E1%85%A9%E1%84%80%E1%85%A9.png?raw=true" width="50%"><br>
 ![](https://img.shields.io/badge/Project-Scrooge-blueviolet?style=for-the-badge)
 ![](https://img.shields.io/badge/Scrooge-Web-black?style=for-the-badge)
 ![](https://img.shields.io/badge/Scrooge-tablet-purple?style=for-the-badge)
