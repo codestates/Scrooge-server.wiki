@@ -4,24 +4,66 @@
   <summary>김솔희</summary>
     <ul>
       <li>Position : Front_end</li>
-      <li>Stack : node.js, axios, react, Redux, SCSS</li>
+      <li>Stack : react, redux, redux-thunk, axios, SCSS</li>
       <li>
         <span>Contributions</span>
         <ul>
           <li>
-            <strong>Basic</strong>
+            <strong>UI/UX 디자인</strong>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <strong>랜딩 페이지</strong>
             <ul>
-              <li>DB Schema 작성</li>
-              <li>아이디어 기획</li>
-              <li>gitbook 작성</li>
+              <li>페럴렉스 스크롤 ( 배경과 컨텐츠에 스크롤 속도를 다르게 주어 공간감 표현)</li>
+              <li>페이드 인 aos 라이브러리 사용</li>
+              <li>스타트 버튼 애니메이션</li>
+              <li>반응형 구현</li>
             </ul>
           </li>
         </ul>
         <ul>
           <li>
-            <strong>Front</strong>
+            <strong>로고 커서 트래킹</strong>
             <ul>
-              <li></li>
+              <li>사용자 커서를 실시간으로 쳐다보는 기능</li>
+            </ul>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <strong>데이페이지 지출 내역 리스트</strong>
+            <ul>
+              <li>반응형 구현</li>
+              <li>작성, 수정, 삭제, 삭제 경고 모달 창 구현</li>
+              <li>카테고리 별 필터, 날짜 별 정렬, 검색 버튼 구현</li>
+            </ul>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <strong>예산 페이지 파이 차트 + 예산 리스트</strong>
+            <ul>
+              <li>예산 작성, 수정, 삭제, 삭제 경고 모달 창 구현</li>
+              <li>파이차트 라이브러리 사용</li>
+            </ul>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <strong>사인업 페이지</strong>
+            <ul>
+              <li>유저 정보 변경에 있는 유저 프로필 사진 인풋(+미리보기 기능) 구현</li>
+            </ul>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <strong>네비게이션 바</strong>
+            <ul>
+              <li>반응형 구현 (태블릿 & 모바일에선 토글, 데스크탑에선 항시 보이게 구현)</li>
+              <li>사용자가 현재 방문중인 페이지 하이라이트</li>
             </ul>
           </li>
         </ul>
