@@ -59,35 +59,6 @@
 
 
 <details>
-  <summary>이찬양</summary>
-    <ul>
-      <li>Position : Back_end</li>
-      <li>Stack : node.js, express, sequelize, mysql, AWS, axios</li>
-      <li>
-        <span>Contributions</span>
-        <ul>
-          <li>
-            <strong>Basic</strong>
-            <ul>
-              <li>DB Schema 작성</li>
-              <li>gitbook API문서 작성</li>
-            </ul>
-          </li>
-        </ul>
-        <ul>
-          <li>
-            <strong>Back</strong>
-            <ul>
-              <li></li>
-            </ul>
-          </li>
-        </ul>
-     </li>
-  </ul>
-</details>
-
-
-<details>
   <summary>박민규</summary>
     <ul>
       <li>Position : Back_end</li>
@@ -115,3 +86,30 @@
   </ul>
 </details>
 
+<details>
+  <summary>이찬양</summary>
+    <ul>
+      <li>Position : Back_end</li>
+      <li>Stack : node.js, express, sequelize, mysql, AWS, axios</li>
+      <li>
+        <span>Contributions</span>
+        <ul>
+          <li>
+            <strong>Basic</strong>
+            <ul>
+              <li>DB Schema 작성</li>
+              <li>gitbook API문서 작성</li>
+            </ul>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <strong>Back</strong>
+            <ul>
+              <li></li>
+            </ul>
+          </li>
+        </ul>
+     </li>
+  </ul>
+</details>
