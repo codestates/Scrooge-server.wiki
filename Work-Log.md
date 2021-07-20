@@ -62,23 +62,87 @@
   <summary>박민규</summary>
     <ul>
       <li>Position : Back_end</li>
-      <li>Stack : node.js, express, sequelize, mysql, axios</li>
+      <li>Stack : JavaScript, Node.js, Express, Sequelize, MySQL, JWT, Multer,Nodemailer, axios crypto, xlsx</li>
       <li>
         <span>Contributions</span>
         <ul>
           <li>
-            <strong>Basic</strong>
+            <strong>CRUD</strong>
             <ul>
-              <li>DB Schema 작성</li>
-              <li>gitbook API문서 작성</li>
+              <li>유저 CRUD 구현</li>
+              <li>지출 CRUD 구현</li>
+              <li>카테고리 CRUD 구현</li>
             </ul>
           </li>
         </ul>
         <ul>
           <li>
-            <strong>Back</strong>
+            <strong>임시 비밀번호 발급</strong>
             <ul>
-              <li></li>
+              <li>무작위 6자리 임시 비밀번호 발급</li>
+              <li>Nodemailer 사용하여 임시 비밀번호를 이메일로 전송하는 기능 구현</li>
+            </ul>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <strong>OAuth2</strong>
+            <ul>
+              <li>구글과 카카오의 유저정보를 기반으로 소셜 회원가입 구현</li>
+              <li>구글 로그인 구현</li>
+              <li>카카오 로그인 구현</li>
+            </ul>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <strong>엑셀 다운로드</strong>
+            <ul>
+              <li>xlsx 사용하여 데이터 다운로드 구현</li>
+            </ul>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <strong>데이터 계산</strong>
+            <ul>
+              <li>페이지 상단에 이번 달 데이터 로직 구현</li>
+              <li>페이지 데이터 로직 구현</li>
+            </ul>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <strong>Sequelize</strong>
+            <ul>
+              <li>Ondelete를 사용하여 자동 삭제 구현</li>
+              <li>Foreign Key를 사용하여 관계 설정</li>
+              <li>model, migration 설정</li>
+            </ul>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <strong>에러 페이지</strong>
+            <ul>
+              <li>디자인 및 구현</li>
+              <li>반응형 구현</li>
+            </ul>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <strong>라우팅 설정</strong>
+            <ul>
+              <li>controllers와 서버 연결</li>
+            </ul>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <strong>Back_end Flow chart</strong>
+            <ul>
+              <li>디자인 및 제작</li>
             </ul>
           </li>
         </ul>
