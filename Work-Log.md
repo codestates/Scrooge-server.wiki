@@ -75,23 +75,57 @@
   <summary>손용휘</summary>
     <ul>
       <li>Position : Front_end</li>
-      <li>Stack : node.js, axios, react, Redux, SCSS</li>
+      <li>Stack : React, Redux, axios, SCSS </li>
       <li>
         <span>Contributions</span>
         <ul>
           <li>
-            <strong>Basic</strong>
+            <strong>지출 기록 페이지</strong>
             <ul>
-              <li>DB Schema 작성</li>
-              <li>gitbook 작성</li>
+              <li>상단부 데이터 받아서 리덕스 저장 및 구현</li>
             </ul>
           </li>
         </ul>
         <ul>
           <li>
-            <strong>Front</strong>
+            <strong>월별 페이지 하단부 캘린더</strong>
             <ul>
-              <li></li>
+              <li>fullCalendar 라이브러리 사용</li>
+              <li>내부 일별 지출 총합 및 일자별 총합 계산하여 예산 초과시 시각적피드백 구현</li>
+            </ul>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <strong>연도별 페이지</strong>
+            <ul>
+              <li>상단부 React-Google-Chart 라이브러리 구현</li>
+              <li>하단부 랭킹 시스템 구현</li>
+            </ul>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <strong>개인 설정 페이지</strong>
+            <ul>
+              <li>페이지 하단부 Axios 및 디자인 구현</li>
+            </ul>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <strong>로그인 및 회원가입 페이지</strong>
+            <ul>
+              <li>소셜 로그인 및 회원가입 구현</li>
+              <li>로그인 및 회원가입 시 나타날 수 있는 오류를 모달창으로 출력</li>
+            </ul>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <strong>랜딩 페이지 Carousel 구현</strong>
+            <ul>
+              <li>랜딩 페이지 Carousel 및 이동 버튼 구현</li>
             </ul>
           </li>
         </ul>
