@@ -50,3 +50,7 @@ Scrooge는 단순히 수입과 지출이 완벽하게 똑같아야 차액이 생
 ![](https://img.shields.io/badge/BACK-MySQL-99FFFF?style=for-the-badge&logo=mysql&logoColor=99FFFF%22)<br>
 ![](https://img.shields.io/badge/BACK-AWS-%23F8991D?style=for-the-badge&logoColor=white%22)
 ![](https://img.shields.io/badge/back-OAuth-%23002A7A?style=for-the-badge)
+
+---
+Copyright ⓒ2021 All rights reserved by Team A.T.M <br>
+A.T.M Member : [이찬양](https://github.com/chanyang721), [박민규](https://github.com/pmg7522), [김솔희](https://github.com/solheee), [손용휘](https://github.com/hihello1123)
